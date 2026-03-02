@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: 'Namit Dasappanavar - Portfolio',
   description: 'Business Analyst portfolio focused on SaaS workflows, Salesforce, and automation.',
   icons: {
-    icon: '/favicon.png',
+    icon: '/icon.svg',
   },
   generator: 'v0.dev',
 }

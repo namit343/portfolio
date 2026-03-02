@@ -1,7 +1,7 @@
 'use client'
 
 import Image from 'next/image'
-import { Mail, Github, Linkedin, Phone, MapPin, Briefcase, GraduationCap, Sparkles } from 'lucide-react'
+import { Mail, Github, Linkedin, Phone, MapPin, Briefcase, GraduationCap } from 'lucide-react'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { Badge } from '@/components/ui/badge'
 import { Navbar } from '../components/navbar'
@@ -72,7 +72,7 @@ export default function PortfolioPage() {
         <div className="mx-auto w-full max-w-md">
           <div className="overflow-hidden rounded-2xl border border-white/20 bg-white/5 p-2">
             <Image
-              src="/placeholder-user.jpg"
+              src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/2024-04-06%20(1).jpg-zyceQhpf7yuYqFt45V8OBagZH83cJa.jpeg"
               alt="Namit Dasappanavar"
               width={600}
               height={600}
@@ -195,22 +195,6 @@ export default function PortfolioPage() {
           </div>
         </section>
 
-        <section id="plan" className="space-y-6 border-t border-white/15 pt-16">
-          <h2 className="inline-flex items-center gap-2 text-3xl font-semibold">
-            <Sparkles className="h-6 w-6" /> Website Improvement Plan
-          </h2>
-          <Card className="border-white/15 bg-white/5 text-white">
-            <CardContent className="py-6">
-              <ol className="list-decimal space-y-3 pl-5 text-white/85">
-                <li>Introduce a reusable shadcn/ui section system to keep spacing, typography, and cards consistent.</li>
-                <li>Add project case-study pages with measurable outcomes and links to artifacts.</li>
-                <li>Set up a CMS or markdown content layer so resume updates can be published quickly.</li>
-                <li>Improve conversion by adding a focused CTA section and downloadable PDF resume.</li>
-                <li>Optimize SEO and performance (metadata, OpenGraph image, image compression, lighthouse audits).</li>
-              </ol>
-            </CardContent>
-          </Card>
-        </section>
       </main>
     </div>
   )
