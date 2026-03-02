@@ -102,7 +102,7 @@ export default function PortfolioPage() {
           <Card className="border-white/15 bg-white/5 text-white">
             <CardHeader>
               <CardTitle className="inline-flex items-center gap-2 text-xl">
-                <Briefcase className="h-5 w-5" /> Business Analyst Intern · WarpDrive Tech Works
+                <Briefcase className="h-5 w-5" /> Business Analyst · WarpDrive Tech Works
               </CardTitle>
               <CardDescription className="text-white/70">Sep 2025 – Present · Bengaluru</CardDescription>
             </CardHeader>
