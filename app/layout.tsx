@@ -1,16 +1,16 @@
 import './globals.css'
-import { JetBrains_Mono } from 'next/font/google'
+import { Inter } from 'next/font/google'
 import { Metadata } from 'next'
 
-const jetBrainsMono = JetBrains_Mono({ subsets: ['latin'] })
+const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
   title: 'Namit Dasappanavar - Portfolio',
-  description: 'Information Technology Student & Web Developer',
+  description: 'Business Analyst portfolio focused on SaaS workflows, Salesforce, and automation.',
   icons: {
     icon: '/favicon.png',
   },
-    generator: 'v0.dev'
+  generator: 'v0.dev',
 }
 
 export default function RootLayout({
@@ -20,8 +20,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className={jetBrainsMono.className}>{children}</body>
+      <body className={inter.className}>{children}</body>
     </html>
   )
 }
-
